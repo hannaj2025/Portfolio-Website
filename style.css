@@ -1,0 +1,45 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 70px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero span {
+  color: #ffe600;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.skill-box {
+  background: #f1f1f1;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.project-card {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.footer {
+  background: #222;
+  color: white;
+  padding: 15px;
+}
